@@ -1,2 +1,23 @@
 # Dossier de notes / remarques — ne pas versionner
 REMARQUES/
+
+# Environnement & caches
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Données (garder la structure via .gitkeep)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Artefacts modèles
+artifacts/
+*.joblib
+*.pkl
+
+# Secrets
+.env
